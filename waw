@@ -1,0 +1,4 @@
+LHWwZ77wYf
+Take this string of letters and numbers. Take the characters in odd positions and call this string A. Take the characters in even positions and call this B. Take the characters in B and reverse them. Finally, add them on to the end of string A.
+With this new code, for every one, shift the letter/number one behind it, and for every zero, do nothing. (If it is a 1: (A -> Z) (2 -> 1)). This is the code: 1100100110.
+You may have seen a code similar to this before on Discord, try to figure out what it does.
